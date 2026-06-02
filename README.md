@@ -12,7 +12,7 @@ The dashboard transforms raw HR data into meaningful insights that help understa
 
 > Replace the image path below with your uploaded screenshot path after pushing to GitHub.
 
-![HR Analytics Dashboard](Screenshot 2026-05-31 205210.png)
+![HR Analytics Dashboard](https://github.com/riyagoswamibhu-pixel/HR-Analytics-Dashboard/blob/main/Screenshot%202026-05-31%20205210.png)
 
 ---
 
